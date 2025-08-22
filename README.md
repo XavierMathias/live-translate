@@ -1,0 +1,1 @@
+In this project, the program will take a live video feed and have it dubbed live. This will be achieved by doing a delayed recording and translation, grabbing 10s of video, have it translated through a pipeline, then return the video on a webpage.
